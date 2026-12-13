@@ -33,7 +33,7 @@ PRIVACY_UPDATED = "December 12, 2026"
 
 # Shown instead of "more trips" on this one-trip site: where LOW PROFILE goes next.
 CROSS = [
-    {"href": "https://lowprofilecharters.com/trips/bahamas-fishing-charters/", "img": "low-profile-bahamas",
+    {"href": "https://catislandfishing.com/", "img": "low-profile-bahamas",
      "alt": "LOW PROFILE in the Bahamas", "hrs": "Feb", "unit": "&ndash;MAY", "name": "Bahamas, Cat Island",
      "text": "After NC, LOW PROFILE heads to Hawks Nest on Cat Island for blue marlin, wahoo, yellowfin and mahi."},
     {"href": "https://njtunacharters.com/", "img": "tuna-pair",
