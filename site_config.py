@@ -60,11 +60,11 @@ TRIPS = [
             "This is a full-day private charter for up to 6 anglers aboard LOW PROFILE, a 55' Gwaltney custom Carolina with twin 800 hp CATs. She spends the winter at Pirate's Cove Marina in Manteo, a short ride from Oregon Inlet, so most of your day goes to fishing, not running.",
             "The crew reads the conditions each morning and picks the method: trolling spreads, casting to fish feeding on top, or setting up a chunk slick. When a giant eats, everyone takes a turn. Fights on stand-up and chair gear often run an hour or longer.",
         ],
-        "timeline": [("At the dock", "Meet the crew on charter boat row at Pirate's Cove Marina; the captain confirms the time the evening before."),
+        "timeline": [("Around 7 AM", "Meet the crew on charter boat row at Pirate's Cove Marina; the captain confirms the time the evening before."),
                      ("Leaving the dock", "Cross Roanoke Sound and run out Oregon Inlet."),
                      ("On the grounds", "Look for birds, bait and fish on the sounder, then set the spread."),
                      ("Fish on", "Rotate anglers through the fight; the crew handles the leader and the release."),
-                     ("About 8 hours later", "Back through the inlet and at the dock, with photos of your fish.")],
+                     ("About 3 to 4 PM", "Back through the inlet and at the dock, with photos of your fish.")],
         "species": ["Giant bluefin tuna", "Medium and school bluefin"],
         "fit": [
             "Anglers who want to hook the biggest fish of their life.",
@@ -73,7 +73,7 @@ TRIPS = [
         ],
         "season": "The Oregon Inlet giant bluefin season for LOW PROFILE runs from January into February, then the boat heads to the Bahamas. Winter dates are limited, so check the calendar for what's still open, or text us your flexible dates.",
         "faq": [
-            ("How long is the trip?", "It's a full day of about 8 hours. The captain confirms the time the evening before based on weather and where the fish are."),
+            ("How long is the trip?", "It's a full day. Trips usually leave around 7 AM and are back about 3 to 4 PM. The captain confirms the time the evening before based on weather and where the fish are."),
             ("Can we keep a giant?", "Bluefin rules and quotas change from season to season. Most giants are released; the captain will explain what's allowed on your date."),
             ("What if the weather is bad?", "Winter weather on the Outer Banks can change fast. The captain makes the call, usually the day before. If we cancel for weather, you can move to another date or get your deposit back."),
             ("Is there a cabin and a bathroom?", "Yes. LOW PROFILE has an enclosed salon and a head, so there's somewhere to get out of the wind between bites."),
