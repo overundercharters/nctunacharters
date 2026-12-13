@@ -1,0 +1,19 @@
+# Old WordPress pages (2023 site) -> new pages
+/chater-fleet/    /#boat     301
+/chater-fleet     /#boat     301
+/charter-fleet/   /#boat     301
+/charter-fleet    /#boat     301
+/fishing-trips/   /trips/oregon-inlet-giant-bluefin-charter/  301
+/fishing-trips    /trips/oregon-inlet-giant-bluefin-charter/  301
+/about-us/        /#run      301
+/about-us         /#run      301
+/contact/         /#book     301
+/contact          /#book     301
+/rates/           https://overundercharters.com/fishing-charters/daily-rates/  301
+/fishing-rates/   https://overundercharters.com/fishing-charters/daily-rates/  301
+/fishing-rates    https://overundercharters.com/fishing-charters/daily-rates/  301
+/mirage-boats/    /          301
+/feed/*           /          301
+/wp-content/*     /          301
+/wp-admin/*       /          301
+/blog/*           /          301
