@@ -8,7 +8,7 @@ no specific open dates ("a few dates left", point to the calendar).
 DOMAIN = "nctunacharters.com"
 SITE = "https://" + DOMAIN
 SITE_NAME = "NC Tuna Charters"
-LOGO_HTML = 'NC <span>TUNA</span> CHARTERS'
+LOGO_HTML = '<img src="/img/ou-mark.svg" alt="Over Under Charters" width="44" height="44">NC <span>TUNA</span> CHARTERS'
 NAV = [("/#run", "The run"), ("/#trip", "The trip"), ("/#plan", "Plan your trip"), ("/#catch", "Catch"), ("/#faq", "FAQ"), ("/#book", "Book")]
 SMS_BODY = "Hi%2C%20I%27m%20interested%20in%20an%20NC%20giant%20bluefin%20trip.%20Dates%3A%20%20Group%20size%3A%20"
 OTHERS_HEADING = "After the NC season"
